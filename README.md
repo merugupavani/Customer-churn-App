@@ -278,9 +278,9 @@ streamlit run app.py
 
 B.Tech CSE (Data Science)
 
-📧 Email: your-email@example.com
+📧 Email: mpavani734@gmail.com
 
-🔗 LinkedIn: *(Add your profile)*
+🔗 LinkedIn: https://www.linkedin.com/in/pavani-merugu-4889102ab/
 
 💻 GitHub: https://github.com/merugupavani
 
